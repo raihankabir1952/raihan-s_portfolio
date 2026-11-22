@@ -82,6 +82,60 @@ const projects = [
         live:
             "https://code-sphere-swart.vercel.app/",
     },
+    {
+    id: "equiply",
+    name: "Equiply",
+    category: "Full-Stack Equipment Rental Platform",
+    description:
+        "A full-stack equipment rental platform where users can discover and rent equipment, owners can list and manage their equipment, and administrators can approve listings and oversee rental activities. The platform includes secure authentication, availability tracking, online payments, and role-based dashboards.",
+    tech: [
+        "Next.js",
+        "React",
+        "JavaScript",
+        "Tailwind CSS",
+        "Shadcn UI",
+        "Framer Motion",
+        "Express.js",
+        "Node.js",
+        "MongoDB",
+        "Better Auth",
+        "JWT",
+        "jose",
+        "Stripe",
+        "ImgBB",
+        "Lucide React",
+        "Vercel",
+    ],
+    features: [
+        "User registration and login with email/password and Google OAuth",
+        "JWT-based authentication and role-based authorization",
+        "Equipment listing with admin approval workflow",
+        "Browse approved equipment with search, category, price, and availability filters",
+        "Detailed equipment information and rental pricing",
+        "Equipment availability tracking based on rental date ranges",
+        "Create rental bookings with quantity and date selection",
+        "Secure online payments using Stripe Checkout",
+        "Stripe webhook integration for payment confirmation",
+        "Add and manage favorite equipment",
+        "Owner dashboard for equipment and rental management",
+        "Customer dashboard for booking and rental history",
+        "Admin dashboard with user, equipment, and rental management",
+        "Equipment and profile image uploads using ImgBB",
+        "Dashboard analytics and rental statistics",
+        "Automated rental status updates using Vercel Cron Jobs",
+        "Responsive interface with dark and light theme support",
+    ],
+    challenges:
+        "Implementing Better Auth with cross-origin production cookie handling, securing APIs with JWT and role-based authorization, calculating equipment availability across overlapping rental periods, integrating Stripe Checkout with webhook-based payment verification, and configuring automated rental status updates for Vercel serverless deployment.",
+    improvements:
+        "Implement an in-app notification system, add advanced equipment reviews and ratings, introduce rental reminders, improve analytics, and add automated testing and monitoring.",
+    githubClient:
+        "https://github.com/raihankabir1952/equiply_client",
+    githubServer:
+        "https://github.com/raihankabir1952/equiply_server",
+    live:
+        "https://equiply-client.vercel.app/",
+},
 
 
     {

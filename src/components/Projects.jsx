@@ -7,6 +7,7 @@ function Projects() {
     const projectImages = {
         "event-booking": "/image/event-booking.png",
         "codesphere": "/image/codeSphere.png",
+        "equiply":"/image/equiply.png",
         "my-kart":"/image/my-kart.png",
         "togetherly": "/image/togetherly.png",
         "bazar-dor": "/image/bazar.png",
