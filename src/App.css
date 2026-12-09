@@ -182,3 +182,134 @@
     border-right-color: var(--border);
   }
 }
+
+/* Orbit Skills Animation */
+
+
+/* Orbit Skills Animation */
+
+.orbit-track {
+  position: absolute;
+  border-radius: 50%;
+  animation: orbit-rotate linear infinite;
+}
+
+.orbit-outer {
+  width: 340px;
+  height: 340px;
+  animation-duration: 35s;
+}
+
+.orbit-inner {
+  width: 240px;
+  height: 240px;
+  animation-duration: 25s;
+  animation-direction: reverse;
+}
+
+.orbit-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  width: 46px;
+  height: 46px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-accent);
+  border-radius: 50%;
+  background: var(--color-card);
+  color: var(--color-accent);
+  box-shadow: 0 0 18px color-mix(in srgb, var(--color-accent) 15%, transparent);
+
+  transform:
+    rotate(var(--angle))
+    translateY(-170px)
+    rotate(calc(var(--angle) * -1));
+
+  animation: orbit-counter-rotate 35s linear infinite;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.orbit-inner .orbit-icon {
+  width: 42px;
+  height: 42px;
+
+  transform:
+    rotate(var(--angle))
+    translateY(-120px)
+    rotate(calc(var(--angle) * -1));
+
+  animation: orbit-counter-rotate-inner 25s linear infinite;
+}
+
+.orbit-icon:hover {
+  background: var(--color-accent);
+  color: white;
+  box-shadow: 0 0 25px var(--color-accent);
+  cursor: pointer;
+}
+
+@keyframes orbit-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbit-counter-rotate {
+  from {
+    rotate: 0deg;
+  }
+  to {
+    rotate: -360deg;
+  }
+}
+
+@keyframes orbit-counter-rotate-inner {
+  from {
+    rotate: 0deg;
+  }
+  to {
+    rotate: 360deg;
+  }
+}
+
+@media (max-width: 640px) {
+  .orbit-outer {
+    width: 260px;
+    height: 260px;
+  }
+
+  .orbit-inner {
+    width: 180px;
+    height: 180px;
+  }
+
+  .orbit-icon {
+    width: 38px;
+    height: 38px;
+    transform:
+      rotate(var(--angle))
+      translateY(-130px)
+      rotate(calc(var(--angle) * -1));
+  }
+
+  .orbit-inner .orbit-icon {
+    width: 36px;
+    height: 36px;
+    transform:
+      rotate(var(--angle))
+      translateY(-90px)
+      rotate(calc(var(--angle) * -1));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-track,
+  .orbit-icon {
+    animation: none !important;
+  }
+}
